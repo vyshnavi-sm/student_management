@@ -5,4 +5,14 @@ node_modules/
 dist/
 
 *.log
-logs
+logs/
+
+*.js
+*.js.map
+
+*.d.ts
+
+.vscode/
+
+.DS_Store
+Thumbs.db
